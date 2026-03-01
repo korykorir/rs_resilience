@@ -1,0 +1,43 @@
+{
+  "y_LandDegradation_LogReg": {
+    "best_score": 0.6556146572104019,
+    "best_params": {
+      "clf__solver": "liblinear",
+      "clf__penalty": "l1",
+      "clf__max_iter": 2000,
+      "clf__C": 0.1
+    },
+    "use_smote": false
+  },
+  "y_LandDegradation_GB": {
+    "best_score": 0.5922281323877069,
+    "best_params": {
+      "clf__subsample": 1.0,
+      "clf__n_estimators": 100,
+      "clf__min_samples_split": 2,
+      "clf__max_depth": 3,
+      "clf__learning_rate": 0.1
+    },
+    "use_smote": false
+  },
+  "y_CroppingSystem_LogReg_SMOTE": {
+    "best_score": 0.6283949739212897,
+    "best_params": {
+      "clf__solver": "saga",
+      "clf__penalty": "l1",
+      "clf__max_iter": 1000,
+      "clf__C": 5
+    },
+    "use_smote": true
+  },
+  "y_CroppingSystem_SVM": {
+    "best_score": 0.6202655286865812,
+    "best_params": {
+      "clf__kernel": "linear",
+      "clf__gamma": 0.1,
+      "clf__degree": 4,
+      "clf__C": 1
+    },
+    "use_smote": false
+  }
+}

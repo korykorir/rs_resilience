@@ -1,0 +1,10 @@
+{
+  "y_LandDegradation": {
+    "optimal_threshold": 0.5,
+    "model_key": "y_LandDegradation_LogReg"
+  },
+  "y_CroppingSystem": {
+    "optimal_threshold": 0.5,
+    "model_key": "y_CroppingSystem_LogReg_SMOTE"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "y_LandDegradation": {
+    "best_model": "LogReg",
+    "best_score": 0.6091459810874704,
+    "use_smote": false,
+    "alternative": "GB",
+    "alt_score": 0.5922281323877069,
+    "alt_use_smote": false
+  },
+  "y_CroppingSystem": {
+    "best_model": "LogReg",
+    "best_score": 0.6258803540382487,
+    "use_smote": true,
+    "alternative": "SVM",
+    "alt_score": 0.6064596175122492,
+    "alt_use_smote": false
+  }
+}
